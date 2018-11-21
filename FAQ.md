@@ -99,3 +99,7 @@ Unity公式の[FBX Exporter](https://assetstore.unity.com/packages/essentials/fb
 ## VR内にアニメーションウインドウが表示されない
 
 Unityエディタがアニメーションウインドウのみ子ウインドウになってる状態になってる事を確認してください。
+
+## ノードに表示されるゲームオブジェクト名が変な方を向いてる
+
+MainCameraタグが付いたカメラの方を向く仕様になってるので、他のカメラにMainCameraタグが付いていたら外してください。
