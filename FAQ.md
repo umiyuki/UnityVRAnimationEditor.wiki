@@ -47,3 +47,35 @@ Animatorのみで制御する場合は、全身用、表情用、手のポーズ
 こちらのスクリプトを使って手のポーズのアニメーションクリップを作成してください。
 
 [https://github.com/umiyuki/HumanoidHandPoseHelper/tree/master/Assets/HumanoidHandPoseHelper](https://github.com/umiyuki/HumanoidHandPoseHelper/tree/master/Assets/HumanoidHandPoseHelper)
+
+## Timelineを再生しようとするとエディタが固まった
+
+Unityエディタの不具合だと思われますが、原因調査中です。
+
+シーンを開き直したり、プロジェクトを開き直してみてください。
+
+## 急にFBBIK Head EffectorやLook At IKが効かなくなった
+
+無理やりExecuteInEditModeを使ってエディタ上で動作させてるので、なにかの拍子に参照が切れてしまう事があるようです。
+
+何か変だと思ったらとりあえずシーンを開き直してみてください。
+
+## IKで作成したアニメーションを手動で作り込みたい
+
+Genericで作成したアニメーションはボーントランスフォームが記録されてるので手動で微調整できます。
+
+その際、IKで上書きされないようにweightをゼロにするなどして無効化してください。
+
+## どうしてもHumanoidタイプのアニメーションクリップを作りたい
+
+Unityエディタは基本的にHumanoidタイプのアニメーションクリップは作成できませんが、GenericタイプのアニメーションをHumanoidタイプに変換する裏技があります。
+
+まず、GenericキャラクターのアニメーションコントローラにUVAEで作ったアニメーションが設定されてる状態にしてください。
+
+Unity公式の[FBX Exporter](https://assetstore.unity.com/packages/essentials/fbx-exporter-101408)をインポートしてください。
+
+キャラクターをアニメーション付きFBXとしてエクスポートしてください。
+
+出力されたFBXをHumanoid形式でインポートしてください。
+
+もし上手く行けばHumanoidタイプのアニメーションクリップが得られます。
