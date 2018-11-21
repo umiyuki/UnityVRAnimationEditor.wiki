@@ -85,3 +85,9 @@ Unity公式の[FBX Exporter](https://assetstore.unity.com/packages/essentials/fb
 出力されたFBXをHumanoid形式でインポートしてください。
 
 もし上手く行けばHumanoidタイプのアニメーションクリップが得られます。
+
+## プレイモードでもろもろ不可思議な事が起きる
+
+キャラクターにアニメーション編集に必要無いゲーム用などのスクリプトが付いてると悪影響がある可能性があるので外してください。
+
+## 
