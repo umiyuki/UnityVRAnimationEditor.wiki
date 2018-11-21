@@ -60,7 +60,7 @@ Animatorのみで制御する場合は、全身用、表情用、手のポーズ
 
 こちらのスクリプトを使って手のポーズのアニメーションクリップを作成してください。
 
-[https://github.com/umiyuki/HumanoidHandPoseHelper/tree/master/Assets/HumanoidHandPoseHelper](https://github.com/umiyuki/HumanoidHandPoseHelper/tree/master/Assets/HumanoidHandPoseHelper)
+[https://github.com/umiyuki/HumanoidHandPoseHelper](https://github.com/umiyuki/HumanoidHandPoseHelper)
 
 ## Timelineを再生しようとするとエディタが固まった
 
