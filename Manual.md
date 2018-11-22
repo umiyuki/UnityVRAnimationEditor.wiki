@@ -154,7 +154,7 @@ Redo: Same behavior as Ctrl + Y
 
 Some operations can be performed by pushing the side of the touchpad. It is faster than operating on the UI.
 
-! [touchpad] (https://github.com/umiyuki/UnityVRAnimationEditor/wiki/images/touchpad.jpg)
+![touchpad](https://github.com/umiyuki/UnityVRAnimationEditor/wiki/images/touchpad.jpg)
 
 Left controller
 
