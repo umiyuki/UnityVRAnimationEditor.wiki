@@ -4,6 +4,6 @@
 
 [[Control your own objects and characters]]
 
-[[About creating animation clips]]
+[[About creating animationclips]]
 
 [[FAQ]]
