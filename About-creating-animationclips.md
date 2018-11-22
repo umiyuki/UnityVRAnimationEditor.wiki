@@ -1,4 +1,4 @@
-# About creation of animation clip
+# About creating animationclips
 
 # Unity animation clip specification
 
