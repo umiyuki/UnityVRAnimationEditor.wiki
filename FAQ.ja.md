@@ -14,7 +14,7 @@
 
 ![Quaternion](https://github.com/umiyuki/UnityVRAnimationEditor/wiki/images/quaternion.jpg)
 
-新規アニメーションクリップを全てクォータニオン補間で初期化してくれる[[ヘルパー|自前のオブジェクトやキャラを操作する#アニメーションクリップ初期化ヘルパー]]を用意しています。
+新規アニメーションクリップを全てクォータニオン補間で初期化してくれる[[ヘルパー|Control-your-own-objects-and-characters#Animation clip-initialization-helper.ja]]を用意しています。
 
 ## キャラクターのノードが動かせない
 
