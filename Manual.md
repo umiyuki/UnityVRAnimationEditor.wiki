@@ -82,7 +82,7 @@ When you want to move far away you can quickly move yourself to a giant.
 
 When pointing the controller to the animation window or operation UI, the pointer is displayed.
 
-![UI](https://github.com/umiyuki/UnityVRAnimationEditor/wiki/images/ ui.jpg)
+![UI](https://github.com/umiyuki/UnityVRAnimationEditor/wiki/images/ui.jpg)
 
 When the UI is in the way, you can switch display / non-display by pressing the menu button on the left controller.
 
