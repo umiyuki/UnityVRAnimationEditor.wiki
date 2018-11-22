@@ -1,7 +1,9 @@
-[[マニュアル]]
+[[日本語で読む|Home.ja]]
 
-[[自前のオブジェクトやキャラを操作する]]
+[[Manual.]]
 
-[[アニメーションクリップの作成について]]
+[[Control your own objects and characters]]
+
+[[About creating animation clips]]
 
 [[FAQ]]
