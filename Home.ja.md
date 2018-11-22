@@ -5,6 +5,6 @@ Read this in [[English|Home]]
 
 [[自前のオブジェクトやキャラを操作する|Control your own objects and characters.ja]]
 
-[[アニメーションクリップの作成について|About creating animation clips.ja]]
+[[アニメーションクリップの作成について|About creating animationclips.ja]]
 
 [[FAQ|FAQ.ja]]
