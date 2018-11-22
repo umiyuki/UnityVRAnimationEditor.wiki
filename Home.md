@@ -1,6 +1,6 @@
 [[日本語で読む|Home.ja]]
 
-[[Manual.]]
+[[Manual]]
 
 [[Control your own objects and characters]]
 
