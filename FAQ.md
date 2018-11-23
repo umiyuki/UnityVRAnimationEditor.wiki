@@ -14,7 +14,7 @@ Sorry to trouble you, please select all Rotation items, right-click to select In
 
 ![Quaternion](https://github.com/umiyuki/UnityVRAnimationEditor/wiki/images/quaternion.jpg)
 
-We prepare all new animation clips by quaternion interpolation [[helper|Control-your-own-objects-and-characters#Animation clip-initialization-helper]]].
+We prepare all new animation clips by quaternion interpolation [[helper|Control-your-own-objects-and-characters#Animation clip-initialization-helper]].
 
 ## The character's node can not move
 
