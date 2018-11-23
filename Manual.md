@@ -216,7 +216,7 @@ Actually animate Unity, and further animation clip of expression and animation c
 
 Assets / UnityVRAnimationEditor / Sample / Scenes / SampleUnityChan_FinalIK_Timeline Please open the scene.
 
-! [Timeline Sample] (https://github.com/umiyuki/UnityVRAnimationEditor/wiki/images/timelinesample.jpg)
+![Timeline Sample](https://github.com/umiyuki/UnityVRAnimationEditor/wiki/images/timelinesample.jpg)
 
 Please open the Timeline window and select the "Timeline" object of the scene.
 
